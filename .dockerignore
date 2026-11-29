@@ -1,0 +1,5 @@
+private/.env
+private/database/sessions/
+private/database/.secret
+.git
+*.log
