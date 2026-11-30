@@ -1,0 +1,6 @@
+# DOCheck Groq setup
+Northflank runtime variables: AI_PROVIDER=groq, GROQ_API_KEY=<your key>, GROQ_MODEL=llama-3.3-70b-versatile (or a supported chat model), PUBLIC_CHAT_LLM=false (true enables Groq FAQ selection for visitors). Keep existing database and encryption settings. Never commit private/.env. For localhost copy the example or restore your existing local .env and change the AI settings only; keep the existing DATA_KEY for encrypted records. Rotate exposed credentials; existing encryption keys require a planned migration, not arbitrary replacement.
+
+The assistant retrieves FAQ/KB entries and uses Groq only to select an existing bundled FAQ answer. It never displays generated prose. Patient records, admin KB entries, raw questions and conversation history are not sent to Groq. Normalized known concept tokens and bundled FAQ candidates are sent. Dynamic schedule and personal records use existing server-side rules. Unmatched questions are refused; keyword retrieval can still select an imperfect match. API errors fall back to local retrieval. No web search. Review FAQ content with RHU before production.
+
+Dockerfile renamed to remove .txt. Existing database and account code unchanged. PHP syntax checked; live Groq, Neon and deployment not tested.

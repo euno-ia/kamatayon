@@ -1,0 +1,715 @@
+{
+  "stop": [
+    "the",
+    "a",
+    "an",
+    "of",
+    "is",
+    "are",
+    "was",
+    "were",
+    "in",
+    "at",
+    "to",
+    "for",
+    "and",
+    "or",
+    "do",
+    "does",
+    "did",
+    "could",
+    "i",
+    "my",
+    "me",
+    "you",
+    "your",
+    "it",
+    "its",
+    "this",
+    "that",
+    "there",
+    "any",
+    "please",
+    "pls",
+    "kindly",
+    "ang",
+    "ng",
+    "sa",
+    "mga",
+    "ba",
+    "ni",
+    "si",
+    "nga",
+    "na",
+    "po",
+    "ko",
+    "mo",
+    "ako",
+    "ka",
+    "kay",
+    "og",
+    "ug",
+    "ra",
+    "pud",
+    "lang",
+    "man",
+    "naman",
+    "with",
+    "be",
+    "on",
+    "am",
+    "if",
+    "so",
+    "but",
+    "pero",
+    "apan",
+    "about",
+    "from",
+    "by",
+    "as",
+    "up",
+    "out",
+    "one",
+    "some",
+    "have",
+    "has",
+    "had",
+    "will",
+    "would",
+    "should",
+    "kung",
+    "para",
+    "ang",
+    "nang",
+    "yung",
+    "yong",
+    "ito",
+    "iyon",
+    "kini",
+    "kana",
+    "kanang",
+    "ni",
+    "nako",
+    "nimo",
+    "imo",
+    "imong",
+    "akong",
+    "aking",
+    "iyong",
+    "tell",
+    "show",
+    "give",
+    "let",
+    "us",
+    "we",
+    "our",
+    "they",
+    "them",
+    "their",
+    "he",
+    "she",
+    "his",
+    "her",
+    "not",
+    "no",
+    "yes",
+    "get",
+    "got",
+    "just",
+    "also",
+    "very",
+    "too",
+    "more",
+    "much",
+    "many"
+  ],
+  "lex": {
+    "c_doctor": [
+      "doctor",
+      "doctors",
+      "dr",
+      "doktor",
+      "duktor",
+      "doktora",
+      "duktora",
+      "physician"
+    ],
+    "c_duty": [
+      "duty",
+      "nakaduty",
+      "available",
+      "availability",
+      "avail",
+      "anaa",
+      "naa",
+      "aduna",
+      "adunay"
+    ],
+    "c_exist": [
+      "may",
+      "meron",
+      "mayroon"
+    ],
+    "c_what": [
+      "what",
+      "ano",
+      "anong",
+      "unsa",
+      "unsay"
+    ],
+    "c_who": [
+      "who",
+      "sino",
+      "kinsa",
+      "kinsay"
+    ],
+    "c_can": [
+      "can",
+      "pwede",
+      "puwede",
+      "pwedeng"
+    ],
+    "c_cannot": [
+      "cannot",
+      "cant",
+      "unable",
+      "dili",
+      "hindi"
+    ],
+    "c_use": [
+      "use",
+      "using",
+      "gamit",
+      "gamitin",
+      "gumamit",
+      "mogamit",
+      "paggamit",
+      "gamiton"
+    ],
+    "c_facility": [
+      "facility",
+      "facilities",
+      "pasilidad"
+    ],
+    "c_schedule": [
+      "schedule",
+      "schedules",
+      "iskedyul",
+      "sked",
+      "kalendaryo",
+      "calendar",
+      "week"
+    ],
+    "c_leave": [
+      "leave",
+      "nakaleave",
+      "absent",
+      "seminar",
+      "training"
+    ],
+    "c_yakap": [
+      "yakap"
+    ],
+    "c_philhealth": [
+      "philhealth",
+      "phil",
+      "pin"
+    ],
+    "c_register": [
+      "register",
+      "registration",
+      "signup",
+      "enroll",
+      "enrol",
+      "rehistro",
+      "magrehistro",
+      "magparehistro",
+      "pagrehistro",
+      "pagparehistro",
+      "irehistro",
+      "magregister",
+      "pagregister",
+      "himo",
+      "paghimo",
+      "gumawa",
+      "create",
+      "maghimo",
+      "paghimog"
+    ],
+    "c_registered": [
+      "registered",
+      "rehistrado",
+      "narehistro",
+      "nakarehistro",
+      "marehistro"
+    ],
+    "c_account": [
+      "account",
+      "accounts",
+      "akawnt"
+    ],
+    "c_login": [
+      "login",
+      "signin",
+      "sulod",
+      "pasok",
+      "makapasok",
+      "makasulod",
+      "maglogin",
+      "mologin",
+      "pagsulod",
+      "log"
+    ],
+    "c_password": [
+      "password",
+      "passwords",
+      "pw",
+      "sandi",
+      "pasword"
+    ],
+    "c_forgot": [
+      "forgot",
+      "forget",
+      "nakalimutan",
+      "nakalimot",
+      "nalimtan",
+      "nalimot",
+      "lost",
+      "reset",
+      "recover",
+      "recovery"
+    ],
+    "c_location": [
+      "where",
+      "location",
+      "address",
+      "located",
+      "directions",
+      "map",
+      "saan",
+      "nasaan",
+      "lokasyon",
+      "asa",
+      "diin",
+      "dapit",
+      "lugar",
+      "adres",
+      "puntahan",
+      "adtoan",
+      "route"
+    ],
+    "c_barangay": [
+      "barangay",
+      "barangays",
+      "brgy",
+      "sakop",
+      "saklaw",
+      "covered",
+      "coverage"
+    ],
+    "c_checkup": [
+      "checkup",
+      "record",
+      "records",
+      "history",
+      "konsulta",
+      "consultation",
+      "visit",
+      "visits",
+      "rekord",
+      "kasaysayan",
+      "result",
+      "results"
+    ],
+    "c_privacy": [
+      "privacy",
+      "private",
+      "pribado",
+      "confidential",
+      "kumpidensyal",
+      "security",
+      "secure",
+      "safe",
+      "ligtas",
+      "luwas",
+      "protect",
+      "protection",
+      "datos",
+      "data",
+      "personal",
+      "terms",
+      "conditions",
+      "kondisyon",
+      "kasabutan",
+      "pahintulot",
+      "consent",
+      "agree",
+      "dpa"
+    ],
+    "c_about": [
+      "docheck",
+      "system",
+      "portal",
+      "sistema",
+      "sistem",
+      "features",
+      "feature"
+    ],
+    "c_eligible": [
+      "eligible",
+      "eligibility",
+      "allowed",
+      "qualified",
+      "resident",
+      "residents",
+      "residente",
+      "taga",
+      "nakatira",
+      "nagpuyo",
+      "nonresident",
+      "outside",
+      "labas",
+      "gawas",
+      "live",
+      "living",
+      "lives"
+    ],
+    "c_pending": [
+      "pending",
+      "approval",
+      "approve",
+      "approved",
+      "apruba",
+      "aprobado",
+      "verify",
+      "verification",
+      "verified",
+      "confirm",
+      "confirmation",
+      "kumpirmasyon",
+      "waiting",
+      "hulat",
+      "hintay",
+      "rejected",
+      "denied"
+    ],
+    "c_masterlist": [
+      "masterlist",
+      "listahan"
+    ],
+    "c_how": [
+      "how",
+      "paano",
+      "unsaon",
+      "pano",
+      "pamaagi",
+      "giunsa",
+      "steps",
+      "procedure"
+    ],
+    "c_fee": [
+      "fee",
+      "fees",
+      "bayad",
+      "bayarin",
+      "cost",
+      "price",
+      "presyo",
+      "magkano",
+      "libre",
+      "free",
+      "gasto"
+    ],
+    "c_hours": [
+      "hours",
+      "oras",
+      "time",
+      "opening",
+      "closing",
+      "abli",
+      "moabli",
+      "abri"
+    ],
+    "c_help": [
+      "help",
+      "tulong",
+      "tabang",
+      "makatulong",
+      "makatabang",
+      "katabang",
+      "assistant",
+      "chatbot",
+      "bot"
+    ],
+    "c_settings": [
+      "settings",
+      "setting",
+      "nickname",
+      "profile",
+      "palitan",
+      "baguhin",
+      "usba",
+      "usab",
+      "usbon",
+      "change",
+      "edit"
+    ],
+    "c_vaccine": [
+      "vaccine",
+      "vaccines",
+      "vaccination",
+      "immunization",
+      "bakuna"
+    ],
+    "c_s_dentistry": [
+      "dentist",
+      "dentists",
+      "dentista",
+      "dental",
+      "dentistry"
+    ],
+    "c_s_pediatrics": [
+      "pedia",
+      "pediatra",
+      "pediatric",
+      "pediatrics",
+      "pediatrician"
+    ],
+    "c_s_obgyn": [
+      "ob",
+      "obgyne",
+      "obgyn",
+      "obgy",
+      "gyne",
+      "gynecology",
+      "gynecologist",
+      "obstetrics",
+      "obstetrician"
+    ],
+    "c_s_derma": [
+      "derma",
+      "dermatologo",
+      "dermatology",
+      "dermatologist",
+      "skin"
+    ],
+    "c_s_geri": [
+      "geriatric",
+      "geriatrics",
+      "elderly"
+    ]
+  },
+  "phrases": [
+    [
+      "\\bsign ?up\\b",
+      "signup"
+    ],
+    [
+      "\\bsign ?in\\b",
+      "signin"
+    ],
+    [
+      "\\blog ?in\\b",
+      "login"
+    ],
+    [
+      "\\blog ?out\\b",
+      "logout"
+    ],
+    [
+      "\\bon ?duty\\b",
+      "duty"
+    ],
+    [
+      "\\boff ?duty\\b",
+      "offduty"
+    ],
+    [
+      "\\bcheck ?ups?\\b",
+      "checkup"
+    ],
+    [
+      "\\bphil ?health\\b",
+      "philhealth"
+    ],
+    [
+      "\\bmaster ?list\\b",
+      "masterlist"
+    ],
+    [
+      "\\bnot registered\\b",
+      "unregistered"
+    ],
+    [
+      "\\bwhat (can|do) you do\\b|\\bhelp me\\b|\\bano (ang )?(kaya|magagawa) mo\\b|\\bunsa(y)? (ang )?(imong )?(mahimo|kaya)\\b",
+      "assistant"
+    ]
+  ],
+  "faq": [
+    {
+      "id": "about",
+      "title": "About DOCheck!",
+      "kw": "docheck system portal about features use help what",
+      "scope": "all",
+      "text": {
+        "en": "DOCheck! is the online portal of the Rural Health Unit (RHU) / Municipal Health Office of Cantilan, Surigao del Sur. Patients can view their own check-up records, their YAKAP status and the doctor schedule for the next six working days (Monday to Saturday). RHU staff manage patient records and registrations, and administrators manage doctors, staff and schedules. This assistant explains how to use the system; it cannot diagnose illnesses or give medical advice.",
+        "tl": "Ang DOCheck! ay online portal ng Rural Health Unit (RHU) / Municipal Health Office ng Cantilan, Surigao del Sur. Makikita ng pasyente ang sarili niyang check-up records, YAKAP status, at iskedyul ng mga doktor para sa susunod na anim na araw ng trabaho (Lunes hanggang Sabado). Ang staff ng RHU ang namamahala sa mga rekord at pagpaparehistro ng pasyente, at ang administrator ang namamahala sa mga doktor, staff at iskedyul. Ipinapaliwanag ng assistant na ito ang paggamit ng sistema; hindi ito nagbibigay ng diagnosis o payong medikal.",
+        "ceb": "Ang DOCheck! mao ang online portal sa Rural Health Unit (RHU) / Municipal Health Office sa Cantilan, Surigao del Sur. Makita sa pasyente ang iyang kaugalingong check-up records, YAKAP status, ug ang iskedyul sa mga doktor sulod sa sunod nga unom ka adlaw sa trabaho (Lunes hangtod Sabado). Ang staff sa RHU ang nagdumala sa mga rekord ug pagrehistro sa pasyente, ug ang administrator ang nagdumala sa mga doktor, staff ug iskedyul. Gipatin-aw sa assistant kini ang paggamit sa sistema; dili kini mohatag og diagnosis o medikal nga tambag."
+      }
+    },
+    {
+      "id": "eligibility",
+      "title": "Who can use DOCheck!",
+      "kw": "eligible eligibility allowed qualified resident residents philhealth member outside nonresident access masterlist who can use live",
+      "scope": "all",
+      "text": {
+        "en": "Cantilan residents listed in the RHU masterlist, including verified family members, may register without PhilHealth. Nonresidents need verified PhilHealth membership. Submit your identity details and wait for RHU approval.",
+        "tl": "Maaaring magrehistro ang residente ng Cantilan na nasa masterlist ng RHU, kabilang ang beripikadong kapamilya, kahit walang PhilHealth. Kailangan ng beripikadong PhilHealth membership ang hindi residente. Hintayin ang pag-apruba ng RHU.",
+        "ceb": "Ang residente sa Cantilan nga naa sa masterlist sa RHU, apil ang beripikadong sakop sa pamilya, mahimong magparehistro bisan walay PhilHealth. Ang dili residente kinahanglan og beripikadong PhilHealth membership. Hulata ang pag-apruba sa RHU."
+      }
+    },
+    {
+      "id": "register",
+      "title": "How to create an account",
+      "kw": "register registration signup create account enroll how rehistro magrehistro himo gumawa sign up new account register register",
+      "scope": "all",
+      "text": {
+        "en": "Cantilan residents listed in the RHU masterlist, including verified family members, may register without PhilHealth. Nonresidents need verified PhilHealth membership. Submit your identity details and wait for RHU approval.",
+        "tl": "Maaaring magrehistro ang residente ng Cantilan na nasa masterlist ng RHU, kabilang ang beripikadong kapamilya, kahit walang PhilHealth. Kailangan ng beripikadong PhilHealth membership ang hindi residente. Hintayin ang pag-apruba ng RHU.",
+        "ceb": "Ang residente sa Cantilan nga naa sa masterlist sa RHU, apil ang beripikadong sakop sa pamilya, mahimong magparehistro bisan walay PhilHealth. Ang dili residente kinahanglan og beripikadong PhilHealth membership. Hulata ang pag-apruba sa RHU."
+      }
+    },
+    {
+      "id": "login",
+      "title": "How to log in",
+      "kw": "login signin sulod pasok makapasok makasulod access account email password how locked",
+      "scope": "all",
+      "text": {
+        "en": "To log in, open the login page, enter the email and password of your approved account, and press Log in. Tick Remember me only on your own device. After 5 wrong attempts the account is locked for 15 minutes. If you forgot your password, choose Forgot password.",
+        "tl": "Para mag-login, buksan ang login page, ilagay ang email at password ng iyong approved na account, at pindutin ang Log in. I-tick ang Remember me sa sarili mong device lamang. Pagkatapos ng 5 maling subok, ila-lock ang account sa loob ng 15 minuto. Kung nakalimutan mo ang password, piliin ang Forgot password.",
+        "ceb": "Aron maka-login, ablihi ang login page, isulod ang email ug password sa imong aprobado nga account, ug i-press ang Log in. I-tick ang Remember me sa imong kaugalingong device lamang. Human sa 5 ka sayop nga pagsulay, ma-lock ang account sulod sa 15 ka minuto. Kung nakalimot ka sa password, pilia ang Forgot password."
+      }
+    },
+    {
+      "id": "forgot",
+      "title": "Forgot password",
+      "kw": "forgot forget reset recover password nakalimutan nakalimot nalimtan lost",
+      "scope": "all",
+      "text": {
+        "en": "To reset a forgotten password, choose Forgot password on the login page and enter your account email. If an account exists for it, a reset link valid for 30 minutes is sent to that email. The link can be used only once. If you do not receive the email, contact RHU Cantilan staff.",
+        "tl": "Para i-reset ang nakalimutang password, piliin ang Forgot password sa login page at ilagay ang email ng iyong account. Kung may account para rito, magpapadala ng reset link na may bisa sa loob ng 30 minuto sa email na iyon. Isang beses lang magagamit ang link. Kung hindi mo natanggap ang email, makipag-ugnayan sa staff ng RHU Cantilan.",
+        "ceb": "Aron i-reset ang nalimtang password, pilia ang Forgot password sa login page ug isulod ang email sa imong account. Kung adunay account alang niini, ipadala ang reset link nga balido sulod sa 30 ka minuto sa maong email. Makausa ra magamit ang link. Kung wala nimo madawat ang email, kontaka ang staff sa RHU Cantilan."
+      }
+    },
+    {
+      "id": "pending",
+      "title": "Account pending approval",
+      "kw": "pending approval approve approved waiting verify verification confirm confirmation cannot login hulat hintay apruba masterlist rejected denied",
+      "scope": "all",
+      "text": {
+        "en": "After you register, your account stays pending until RHU staff verify that you are on the Cantilan masterlist or that your PhilHealth number is valid. You cannot log in until it is approved. If you waited a long time, or you were not approved, please visit or contact RHU Cantilan with a valid ID.",
+        "tl": "Pagkatapos mong magrehistro, pending ang account mo hanggang ma-verify ng staff ng RHU na nasa masterlist ka ng Cantilan o na wasto ang iyong PhilHealth number. Hindi ka pa makakapag-login hangga’t hindi ito na-approve. Kung matagal na o hindi ka na-approve, pumunta o makipag-ugnayan sa RHU Cantilan dala ang valid ID.",
+        "ceb": "Human ka magrehistro, pending ang imong account hangtod ma-verify sa staff sa RHU nga anaa ka sa masterlist sa Cantilan o balido ang imong PhilHealth number. Dili ka pa makasulod hangtod dili kini ma-aprobahan. Kung dugay na o wala ka na-aprobahan, adto o kontaka ang RHU Cantilan dala ang valid ID."
+      }
+    },
+    {
+      "id": "privacy",
+      "title": "Data privacy and terms",
+      "kw": "privacy private pribado confidential secure security safe protect terms conditions consent agree data personal information datos luwas ligtas pahintulot kasabutan",
+      "scope": "all",
+      "text": {
+        "en": "Data privacy: DOCheck! collects your name, birthdate, contact details, address or barangay, PhilHealth number and your health records only to provide RHU Cantilan services. Only you and authorized RHU staff and administrators can see your records. Sensitive fields are stored encrypted, the system is protected by login, and your data is not sold or shared with unauthorized persons. Under the Data Privacy Act of 2012 (RA 10173) you may ask to see, correct or withdraw your data by contacting RHU Cantilan. The full Terms and Data Privacy Notice is shown when you register.",
+        "tl": "Data privacy: kinokolekta ng DOCheck! ang iyong pangalan, petsa ng kapanganakan, contact details, address o barangay, PhilHealth number at health records para lamang sa mga serbisyo ng RHU Cantilan. Ikaw at ang mga awtorisadong staff at administrator ng RHU lamang ang makakakita ng iyong mga rekord. Naka-encrypt ang mga sensitibong datos, protektado ng login ang sistema, at hindi ibinebenta o ibinabahagi ang iyong datos sa mga hindi awtorisadong tao. Ayon sa Data Privacy Act of 2012 (RA 10173), maaari mong hilingin na makita, itama o bawiin ang iyong datos sa pamamagitan ng pakikipag-ugnayan sa RHU Cantilan. Ipinapakita ang buong Terms at Data Privacy Notice kapag nagrerehistro ka.",
+        "ceb": "Data privacy: gikolekta sa DOCheck! ang imong ngalan, petsa sa pagkahimugso, contact details, address o barangay, PhilHealth number ug health records alang lamang sa mga serbisyo sa RHU Cantilan. Ikaw ug ang awtorisado nga staff ug administrator sa RHU ra ang makakita sa imong mga rekord. Naka-encrypt ang sensitibo nga datos, gipanalipdan sa login ang sistema, ug dili gibaligya o gihatag ang imong datos sa dili awtorisado nga mga tawo. Subay sa Data Privacy Act of 2012 (RA 10173), mahimo nimong hangyoon nga makita, tul-id o bawion ang imong datos pinaagi sa pagkontak sa RHU Cantilan. Gipakita ang tibuok Terms ug Data Privacy Notice kung magrehistro ka."
+      }
+    },
+    {
+      "id": "yakap",
+      "title": "About YAKAP",
+      "kw": "yakap philhealth primary care program facility register status what",
+      "scope": "all",
+      "text": {
+        "en": "YAKAP is the PhilHealth primary care program. A patient is registered with one participating facility: RHU Cantilan, RHU Madrid or Mata Health. Registration is done by RHU staff. After logging in you can see your own YAKAP status in the YAKAP section of the Patient Portal.",
+        "tl": "Ang YAKAP ay programa ng PhilHealth para sa pangunahing pangangalagang pangkalusugan. Nakarehistro ang pasyente sa isang kasaling pasilidad: RHU Cantilan, RHU Madrid o Mata Health. Ang staff ng RHU ang nagpaparehistro. Pagkatapos mag-login, makikita mo ang sarili mong YAKAP status sa YAKAP section ng Patient Portal.",
+        "ceb": "Ang YAKAP mao ang programa sa PhilHealth alang sa pangunang pag-atiman sa panglawas. Narehistro ang pasyente sa usa ka apil nga pasilidad: RHU Cantilan, RHU Madrid o Mata Health. Ang staff sa RHU ang mo-rehistro. Human maka-login, makita nimo ang imong kaugalingong YAKAP status sa YAKAP section sa Patient Portal."
+      }
+    },
+    {
+      "id": "schedule_howto",
+      "title": "Where to see doctor schedules",
+      "kw": "doctor doktor duktor schedule schedules iskedyul view see how where find duty",
+      "scope": "all",
+      "text": {
+        "en": "Doctor schedules cover the next six working days (Monday to Saturday; there is no Sunday schedule). After logging in, open Doctor Schedules in the Patient Portal. Green means On Duty, gray means Off Duty and yellow means On Leave. You can also ask this assistant, for example: Is there a dentist today? Please confirm availability with RHU Cantilan.",
+        "tl": "Sakop ng iskedyul ng doktor ang susunod na anim na araw ng trabaho (Lunes hanggang Sabado; walang iskedyul tuwing Linggo). Pagkatapos mag-login, buksan ang Doctor Schedules sa Patient Portal. Berde ang On Duty, gray ang Off Duty at dilaw ang On Leave. Maaari mo ring itanong dito sa assistant, halimbawa: May dentista ba ngayon? Kumpirmahin ang availability sa RHU Cantilan.",
+        "ceb": "Ang iskedyul sa doktor naglangkob sa sunod nga unom ka adlaw sa trabaho (Lunes hangtod Sabado; walay iskedyul kada Domingo). Human maka-login, ablihi ang Doctor Schedules sa Patient Portal. Berde ang On Duty, gray ang Off Duty ug dalag ang On Leave. Mahimo usab nimong pangutan-on ang assistant, pananglitan: Naa bay dentista karon? Kumpirmaha ang availability sa RHU Cantilan."
+      }
+    },
+    {
+      "id": "location",
+      "title": "RHU Cantilan location",
+      "kw": "where location address located directions map saan nasaan lokasyon asa diin dapit rhu mho office puntahan",
+      "scope": "all",
+      "text": {
+        "en": "The address of the Municipal Health Office / RHU Cantilan is {LOCATION}.",
+        "tl": "Ang address ng Municipal Health Office / RHU Cantilan ay {LOCATION}.",
+        "ceb": "Ang address sa Municipal Health Office / RHU Cantilan mao ang {LOCATION}."
+      }
+    },
+    {
+      "id": "barangays",
+      "title": "Barangays covered",
+      "kw": "barangay barangays covered coverage sakop saklaw brgy list",
+      "scope": "all",
+      "text": {
+        "en": "RHU Cantilan covers these barangays: {BARANGAYS}.",
+        "tl": "Sakop ng RHU Cantilan ang mga barangay na ito: {BARANGAYS}.",
+        "ceb": "Kini nga mga barangay sakop sa RHU Cantilan: {BARANGAYS}."
+      }
+    },
+    {
+      "id": "facilities",
+      "title": "YAKAP facilities",
+      "kw": "yakap facilities facility where register rhu madrid mata health",
+      "scope": "all",
+      "text": {
+        "en": "The YAKAP facilities in DOCheck! are: {FACILITIES}.",
+        "tl": "Ang mga pasilidad ng YAKAP sa DOCheck! ay: {FACILITIES}.",
+        "ceb": "Ang mga pasilidad sa YAKAP sa DOCheck! mao ang: {FACILITIES}."
+      }
+    },
+    {
+      "id": "assistant",
+      "title": "What this assistant can do",
+      "kw": "assistant chatbot bot help what can you do ask capabilities scope tulong tabang",
+      "scope": "all",
+      "text": {
+        "en": "I can answer questions about how DOCheck! works, registration and login, doctor schedules, YAKAP, the barangays covered, the RHU location, your own records after you log in, and information added by RHU staff. I cannot diagnose illnesses, give medical advice or share other peoples records.",
+        "tl": "Maaari akong sumagot tungkol sa paggamit ng DOCheck!, pagpaparehistro at pag-login, iskedyul ng doktor, YAKAP, mga barangay na sakop, lokasyon ng RHU, sarili mong mga rekord pagkatapos mag-login, at impormasyong idinagdag ng staff ng RHU. Hindi ako makapag-diagnose, makapagbigay ng payong medikal, o makapagbahagi ng rekord ng ibang tao.",
+        "ceb": "Makatabang ko sa mga pangutana bahin sa paggamit sa DOCheck!, pagrehistro ug pag-login, iskedyul sa doktor, YAKAP, mga barangay nga sakop, lokasyon sa RHU, imong kaugalingong mga rekord human maka-login, ug impormasyon nga gidugang sa staff sa RHU. Dili ko makahimo og diagnosis, mohatag og medikal nga tambag, o mo-share sa rekord sa ubang tawo."
+      }
+    },
+    {
+      "id": "settings",
+      "title": "Settings: nickname and password",
+      "kw": "settings setting nickname profile change edit password palitan baguhin usba name update philhealth number",
+      "scope": "patient",
+      "text": {
+        "en": "After logging in, open Settings to change your nickname or your password. Your name, patient number and PhilHealth number are shown there for reference; to correct them, contact RHU Cantilan staff.",
+        "tl": "Pagkatapos mag-login, buksan ang Settings para palitan ang iyong nickname o password. Nakikita roon ang pangalan, patient number at PhilHealth number mo bilang sanggunian; para itama ang mga ito, makipag-ugnayan sa staff ng RHU Cantilan.",
+        "ceb": "Human maka-login, ablihi ang Settings aron usbon ang imong nickname o password. Makita didto ang imong ngalan, patient number ug PhilHealth number isip pakisayran; aron matul-id kini, kontaka ang staff sa RHU Cantilan."
+      }
+    },
+    {
+      "id": "records_howto",
+      "title": "How to view my check-up records",
+      "kw": "checkup record records history view see how konsulta rekord kasaysayan",
+      "scope": "patient",
+      "text": {
+        "en": "After logging in, open History in the Patient Portal to see the check-up records saved for your account. Only you and authorized RHU staff can see them. For corrections, contact RHU Cantilan staff. The assistant does not read out check-up notes for privacy; ask it about your YAKAP status or doctor schedules instead, or open History yourself.",
+        "tl": "Pagkatapos mag-login, buksan ang History sa Patient Portal para makita ang mga check-up record na nakatala sa iyong account. Ikaw at ang mga awtorisadong staff ng RHU lamang ang makakakita nito. Para sa pagtatama, makipag-ugnayan sa staff ng RHU Cantilan.",
+        "ceb": "Human maka-login, ablihi ang History sa Patient Portal aron makita ang mga check-up record nga gitala sa imong account. Ikaw ug ang awtorisado nga staff sa RHU ra ang makakita niini. Alang sa pagtul-id, kontaka ang staff sa RHU Cantilan."
+      }
+    }
+  ]
+}
