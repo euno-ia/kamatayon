@@ -488,7 +488,7 @@ route('DELETE', '/api/admin/kb/{kid}', ['admin'], function (array $a) { q('delet
 function chat_history(array $d): array {
     $raw = is_array($d['history'] ?? null) ? $d['history'] : [];
     $h = [];
-    foreach (array_slice($raw, -4) as $x)
+    foreach (array_slice($raw, -6) as $x)
         if (is_array($x) && in_array($x['role'] ?? '', ['user', 'assistant'], true) && !empty($x['content'])) $h[] = ['role' => $x['role'], 'content' => mb_substr(sstr($x['content']), 0, 500)];
     return $h;
 }
@@ -502,7 +502,7 @@ route('POST', '/api/public/chat', null, function () {
     if (!throttle('chat', 15, 60)) out(['error' => 'Please wait a minute before asking more questions.'], 429);
     $d = body(); $text = mb_substr(trim(sstr($d['q'] ?? '')), 0, 300);
     if ($text === '') out(['error' => 'Type a question'], 400);
-    [$reply, $mode] = public_answer($text, sstr($d['lang'] ?? 'en'));
+    [$reply, $mode] = public_answer($text, sstr($d['lang'] ?? 'en'), chat_history($d));
     out(['answer' => $reply, 'mode' => $mode]);
 });
 route('POST', '/api/chat', ['patient'], function () {
