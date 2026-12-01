@@ -1,0 +1,13 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+ServerSignature Off
+
+<FilesMatch "(^\.|\.env|\.sqlite|\.sqlite3|\.sql|\.log|\.ini|\.bak|\.old|\.json|\.md|\.yaml|\.yml|Dockerfile)$">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+RewriteRule ^ index.php [QSA,L]
